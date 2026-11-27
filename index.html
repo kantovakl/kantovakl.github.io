@@ -6,15 +6,23 @@
 <title>Klára Kantová</title>
 <meta name="description" content="Klára Kantová – economist at Charles University, Prague. Labor economics, meta-analysis, discrimination.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="index.html">Klára Kantová</a>
   <nav>
     <a href="index.html" aria-current="page">Home</a>
-    <a href="research.html">Research</a>
+    <span class="has-sub"><a href="research.html">Research</a><span class="sub">
+      <a href="research.html#publications">Publications</a>
+      <a href="research.html#working-papers">Working papers</a>
+      <a href="research.html#in-progress">Work in progress</a>
+      <a href="research.html#replication">Replication packages</a>
+      <a href="research.html#grants">Grants and awards</a>
+      <a href="research.html#talks">Conferences and visits</a>
+      <a href="research.html#service">Refereeing and media</a>
+    </span></span>
     <a href="teaching.html">Teaching</a>
     <a href="beyond.html">Beyond work</a>
     <a href="cv.html">CV</a>
@@ -26,7 +34,7 @@
     <div>
       <div class="kicker">Economist · Charles University, Prague</div>
       <h1>Klára Kantová</h1>
-      <p class="lead">I study labor markets, discrimination, and how to make empirical evidence in economics more reliable. Much of my work uses meta-analysis and field experiments.</p>
+      <p class="lead">I study labor markets and discrimination, and I check how much of the published evidence in economics holds up. Most of my work is meta-analysis and field experiments.</p>
       <p class="affil">PhD Candidate, Institute of Economic Studies, Faculty of Social Sciences<br>
       Researcher, Department of Economics and Empirical Legal Studies, Faculty of Law</p>
       <div class="links">
@@ -43,17 +51,189 @@
     <img src="assets/atrium.jpg" alt="Portrait of Klára Kantová">
   </section>
 
-  <h2>About</h2>
-  <p>I am a doctoral candidate in Economics and Finance at the Institute of Economic Studies (IES), Charles University, and a researcher at the Department of Economics and Empirical Legal Studies at the Faculty of Law, where I also teach Law and Economics. My research interests are labor economics, behavioral and experimental economics, applied microeconometrics, and meta-analysis. I am an active member of the Meta-Analysis of Economics Research Network (MAER-Net) and co-author of its updated reporting guidelines.</p>
-  <p>Recent projects include a meta-analysis of the substitutability of native and immigrant workers, meta-analyses of pay-transparency laws and of the link between air pollution and suicide, field experiments on discrimination against Roma families in Czechia, Hungary, and Spain, and a meta-meta-analysis of exercise and cognition. I hold BA and MA degrees in Economics and Finance from IES and spent a research stay at the University of Cape Town in 2024.</p>
+  <section class="stats" aria-label="In numbers">
+    <div class="stat"><b>8,237</b><span>estimates collected across four meta-analyses</span></div>
+    <div class="stat"><b>2</b><span>university grants led as principal investigator</span></div>
+    <div class="stat"><b>9</b><span>bachelor theses supervised to defence</span></div>
+    <div class="stat"><b>8</b><span><a href="beyond.html">CrossFit podiums since 2024</a></span></div>
+  </section>
 
-  <h2>Highlights</h2>
-  <div class="grid">
-    <div class="card"><h3>Journal of Economic Surveys, 2026</h3><p>Two co-authored MAER-Net papers on the responsible use of AI in meta-analysis and updated reporting guidelines.</p></div>
-    <div class="card"><h3>Conditionally accepted, Journal of Economic Surveys</h3><p>The Elasticity of Substitution between Native and Immigrant Labor: A Meta-Analysis, with Havránek, Iršová and Schwarz (CEPR DP 21326).</p></div>
-    <div class="card"><h3>Applied Economics, 2024</h3><p>Parental involvement and education outcomes of their children. Awarded an honorable mention by the Czech Economic Society.</p></div>
-    <div class="card"><h3>Principal investigator, GAUK</h3><p>Two Charles University Grant Agency projects, the first completed with a commendation from the Rector.</p></div>
+  <h2>About</h2>
+  <div class="about">
+    <div>
+      <p>I am a doctoral candidate in Economics and Finance at the Institute of Economic Studies (IES), Charles University, and a researcher at the Department of Economics and Empirical Legal Studies at the Faculty of Law, where I also teach Law and Economics. My fields are labor economics, behavioral and experimental economics, applied microeconometrics, and meta-analysis.</p>
+      <p>A meta-analysis collects every estimate of the same effect and asks what the literature really says once selective reporting is accounted for. I have done this for the substitutability of native and immigrant workers, pay-transparency laws, air pollution and suicide, and exercise and cognition. I also run field experiments on discrimination against Roma families in Czechia, Hungary and Spain.</p>
+      <p>I am an active member of the Meta-Analysis of Economics Research Network (MAER-Net) and a co-author of its updated reporting guidelines. I hold BA and MA degrees from IES and spent a research stay at the University of Cape Town in 2024.</p>
+    </div>
+    <figure class="funnel">
+      <svg viewBox="0 0 440 300" role="img" aria-label="Funnel plot with publication bias: published estimates pile up on the right, while those that were never published are missing on the left">
+      <path class="cone" d="M200 30 L42 258 M200 30 L358 258"/>
+      <path class="axis" d="M34 18 V258 H428"/>
+      <line class="true" x1="200" y1="22" x2="200" y2="258"/>
+      <line class="naive" x1="212.5" y1="22" x2="212.5" y2="258"/>
+      <circle class="miss" cx="188.2" cy="113.1" r="3.2"/>
+      <circle class="miss" cx="185.0" cy="197.8" r="3.2"/>
+      <circle class="miss" cx="168.9" cy="104.8" r="3.2"/>
+      <circle class="miss" cx="186.0" cy="144.8" r="3.2"/>
+      <circle class="miss" cx="197.0" cy="181.9" r="3.2"/>
+      <circle class="miss" cx="176.9" cy="133.7" r="3.2"/>
+      <circle class="miss" cx="162.0" cy="106.1" r="3.2"/>
+      <circle class="miss" cx="169.4" cy="205.1" r="3.2"/>
+      <circle class="miss" cx="189.8" cy="231.4" r="3.2"/>
+      <circle class="miss" cx="183.4" cy="157.2" r="3.2"/>
+      <circle class="miss" cx="141.5" cy="128.1" r="3.2"/>
+      <circle class="miss" cx="84.5" cy="83.9" r="3.2"/>
+      <circle class="miss" cx="195.6" cy="142.1" r="3.2"/>
+      <circle class="miss" cx="195.3" cy="191.4" r="3.2"/>
+      <circle class="miss" cx="183.4" cy="171.9" r="3.2"/>
+      <circle class="miss" cx="138.2" cy="164.9" r="3.2"/>
+      <circle class="miss" cx="160.0" cy="196.0" r="3.2"/>
+      <circle class="miss" cx="177.8" cy="116.9" r="3.2"/>
+      <circle class="miss" cx="159.5" cy="139.4" r="3.2"/>
+      <circle class="miss" cx="195.6" cy="193.0" r="3.2"/>
+      <circle class="miss" cx="197.1" cy="210.1" r="3.2"/>
+      <circle class="miss" cx="183.8" cy="84.8" r="3.2"/>
+      <circle class="miss" cx="192.1" cy="178.4" r="3.2"/>
+      <circle class="miss" cx="179.5" cy="215.3" r="3.2"/>
+      <circle class="miss" cx="159.7" cy="110.8" r="3.2"/>
+      <circle class="miss" cx="160.9" cy="180.6" r="3.2"/>
+      <circle class="miss" cx="113.1" cy="127.8" r="3.2"/>
+      <circle class="miss" cx="141.5" cy="119.5" r="3.2"/>
+      <circle class="miss" cx="189.1" cy="131.3" r="3.2"/>
+      <circle class="miss" cx="172.3" cy="124.8" r="3.2"/>
+      <circle class="miss" cx="170.9" cy="109.4" r="3.2"/>
+      <circle class="miss" cx="186.1" cy="208.7" r="3.2"/>
+      <circle class="miss" cx="171.0" cy="130.7" r="3.2"/>
+      <circle class="miss" cx="124.5" cy="118.8" r="3.2"/>
+      <circle class="miss" cx="194.0" cy="113.6" r="3.2"/>
+      <circle class="miss" cx="172.8" cy="193.2" r="3.2"/>
+      <circle class="miss" cx="189.8" cy="109.8" r="3.2"/>
+      <circle class="miss" cx="193.7" cy="240.9" r="3.2"/>
+      <circle class="miss" cx="157.3" cy="201.9" r="3.2"/>
+      <circle class="miss" cx="161.6" cy="84.1" r="3.2"/>
+      <circle class="pt" cx="231.6" cy="155.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="219.1" cy="219.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="203.1" cy="232.1" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="217.7" cy="132.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="208.2" cy="134.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="234.2" cy="63.2" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="228.2" cy="96.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="134.3" cy="44.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="164.7" cy="39.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="206.9" cy="228.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="209.3" cy="158.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="243.6" cy="160.2" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="184.5" cy="68.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="192.6" cy="55.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="138.3" cy="39.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="240.0" cy="121.9" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="96.1" cy="55.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="92.5" cy="44.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="203.6" cy="223.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="200.9" cy="224.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="266.8" cy="56.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="227.5" cy="110.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="259.4" cy="54.1" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="274.8" cy="147.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="203.7" cy="175.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="262.2" cy="103.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="234.3" cy="168.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="201.1" cy="145.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="277.6" cy="107.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="246.4" cy="70.8" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="220.7" cy="55.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="219.7" cy="95.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="204.1" cy="181.2" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="206.6" cy="195.9" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="209.6" cy="99.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="199.7" cy="196.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="237.1" cy="146.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="239.2" cy="203.8" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="219.1" cy="122.9" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="209.2" cy="151.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="209.3" cy="168.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="194.8" cy="238.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="238.4" cy="114.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="210.5" cy="236.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="300.2" cy="114.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="234.5" cy="146.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="276.0" cy="113.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="177.8" cy="71.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="241.6" cy="65.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="282.5" cy="38.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="102.8" cy="64.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="211.1" cy="77.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="247.3" cy="148.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="208.6" cy="235.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="204.6" cy="169.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="263.2" cy="85.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="178.5" cy="45.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="269.4" cy="37.8" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="211.0" cy="184.2" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="295.9" cy="51.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="101.4" cy="61.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="212.4" cy="67.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="82.2" cy="75.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="236.5" cy="124.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="260.4" cy="153.1" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="265.4" cy="67.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="192.4" cy="138.9" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="215.6" cy="80.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="210.9" cy="195.9" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="214.0" cy="50.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="164.4" cy="63.2" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="161.4" cy="39.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="212.1" cy="242.9" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="186.7" cy="114.9" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="258.0" cy="132.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="202.8" cy="161.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="243.4" cy="169.2" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="265.4" cy="135.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="263.5" cy="148.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="121.6" cy="48.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="201.2" cy="249.5" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="270.1" cy="70.1" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="181.9" cy="72.1" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="122.7" cy="118.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="152.8" cy="45.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="57.1" cy="44.9" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="140.2" cy="61.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="217.7" cy="199.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="212.1" cy="219.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="241.7" cy="173.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="243.1" cy="70.2" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="263.9" cy="52.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="276.5" cy="91.0" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="245.0" cy="198.1" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="147.9" cy="178.6" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="216.5" cy="62.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="213.9" cy="184.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="198.7" cy="156.1" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="218.7" cy="222.1" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="248.3" cy="38.3" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="255.8" cy="167.8" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="214.3" cy="166.7" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="233.7" cy="169.4" r="3.2" opacity=".88"/>
+      <circle class="pt" cx="227.0" cy="196.4" r="3.2" opacity=".88"/>
+      <text class="strong" x="194" y="18" text-anchor="end">corrected</text>
+      <text class="acc" x="218.5" y="18">naive mean</text>
+      <text x="428" y="274" text-anchor="end">estimated effect →</text>
+      <text x="24" y="258" transform="rotate(-90 24 258)">precision →</text>
+      <circle class="pt" cx="42" cy="290" r="3.2"/><text x="50" y="293.5">published</text>
+      <circle class="miss" cx="124" cy="290" r="3.2"/><text x="132" y="293.5">never published</text>
+      </svg>
+      <figcaption>The picture behind most of my research: a funnel plot. When small or inconvenient estimates never get published, the average of what remains overstates the true effect.</figcaption>
+    </figure>
   </div>
+
+  <h2>Recent</h2>
+  <ul class="timeline">
+    <li><span class="when">Nov 2026</span><span><a href="research.html#working-papers">Two replication comments</a> for the Institute for Replication, with Martina Lušková</span></li>
+    <li><span class="when">Nov 2026</span><span>The Elasticity of Substitution between Native and Immigrant Labor is <strong>conditionally accepted</strong> at the <em>Journal of Economic Surveys</em></span></li>
+    <li><span class="when">Oct 2026</span><span>New working paper: <a href="research.html#working-papers">A Meta-Analysis of Air Pollution Effects on Suicides</a>, with Vojtěch Mišák</span></li>
+    <li><span class="when">2026</span><span>Effect of Exercise on Cognition, Memory, and Executive Function is <strong>conditionally accepted</strong> at <em>Sports Medicine</em></span></li>
+    <li><span class="when">2026</span><span>Two MAER-Net papers on AI in meta-analysis <a href="research.html#publications">published</a> in the <em>Journal of Economic Surveys</em></span></li>
+  </ul>
 
   <h2>Contact</h2>
   <p>klara.kantova@fsv.cuni.cz · klara.kantova@prf.cuni.cz<br>

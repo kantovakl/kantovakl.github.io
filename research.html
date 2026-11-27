@@ -5,15 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research – Klára Kantová</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="index.html">Klára Kantová</a>
   <nav>
     <a href="index.html">Home</a>
-    <a href="research.html" aria-current="page">Research</a>
+    <span class="has-sub"><a href="research.html" aria-current="page">Research</a><span class="sub">
+      <a href="research.html#publications">Publications</a>
+      <a href="research.html#working-papers">Working papers</a>
+      <a href="research.html#in-progress">Work in progress</a>
+      <a href="research.html#replication">Replication packages</a>
+      <a href="research.html#grants">Grants and awards</a>
+      <a href="research.html#talks">Conferences and visits</a>
+      <a href="research.html#service">Refereeing and media</a>
+    </span></span>
     <a href="teaching.html">Teaching</a>
     <a href="beyond.html">Beyond work</a>
     <a href="cv.html">CV</a>
@@ -23,8 +31,17 @@
 <main class="wrap">
   <h1>Research</h1>
   <p class="lead">Labor economics · discrimination · meta-analysis · experimental economics</p>
+  <div class="subnav">
+    <a href="#publications">Publications</a>
+    <a href="#working-papers">Working papers</a>
+    <a href="#in-progress">Work in progress</a>
+    <a href="#replication">Replication packages</a>
+    <a href="#grants">Grants and awards</a>
+    <a href="#talks">Conferences and visits</a>
+    <a href="#service">Refereeing and media</a>
+  </div>
 
-  <h2>Publications</h2>
+  <h2 id="publications">Publications</h2>
 
   <div class="pub">
     <div class="title">Guidance for the Use of AI in the Meta-Analysis of Economics Research</div>
@@ -41,36 +58,36 @@
   <div class="pub">
     <div class="title">Parental Involvement and Education Outcomes of Their Children</div>
     <div class="meta"><em>Applied Economics</em>, 56(48), 5683–5698, 2024</div>
-    <p class="abstract">Using PISA data, the paper shows that parental involvement is associated with better education outcomes, with notable differences across types of involvement and family background. Honorable mention, Young Economist of the Year, Czech Economic Society (2021).</p>
+    <details class="abs"><summary>Abstract</summary><p>Using PISA data, the paper shows that parental involvement is associated with better education outcomes, with notable differences across types of involvement and family background. Honorable mention, Young Economist of the Year, Czech Economic Society (2021).</p></details>
     <div class="plinks"><a href="https://doi.org/10.1080/00036846.2024.2314569">Journal</a> <a href="https://ideas.repec.org/a/taf/applec/v56y2024i48p5683-5698.html">RePEc</a></div>
   </div>
 
-  <h2>Working papers</h2>
+  <h2 id="working-papers">Working papers</h2>
 
   <div class="pub">
     <div class="title">A Meta-Analysis of Air Pollution Effects on Suicides: Evidence from 56 Studies and 4,542 Estimates <span class="tag accent">New</span></div>
     <div class="meta">with Vojtěch Mišák · SSRN preprint, October 2026</div>
-    <p class="abstract">We collect 4,542 estimates from 56 studies across 15 countries on the relationship between eight air pollutants and suicide rates. After correcting for publication selection, the partial correlation lies between 0.000 and 0.006, and a best-practice estimate for pooled pollutants and PM<sub>2.5</sub> is 0.013, well below the conventional threshold for a small effect. Estimates are larger for ozone and in highly cited studies, and smaller in psychiatry journals, for longer exposure lags, and in countries with high income inequality. The literature is consistent with a small positive association that is inflated by selective reporting.</p>
+    <details class="abs"><summary>Abstract</summary><p>We collect 4,542 estimates from 56 studies across 15 countries on the relationship between eight air pollutants and suicide rates. After correcting for publication selection, the partial correlation lies between 0.000 and 0.006, and a best-practice estimate for pooled pollutants and PM<sub>2.5</sub> is 0.013, well below the conventional threshold for a small effect. Estimates are larger for ozone and in highly cited studies, and smaller in psychiatry journals, for longer exposure lags, and in countries with high income inequality. The literature is consistent with a small positive association that is inflated by selective reporting.</p></details>
     <div class="plinks"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7547679">SSRN</a></div>
   </div>
 
   <div class="pub">
     <div class="title">A Comment on “Physical Activity and Subjective Well-Being: The Roles of Self-Esteem, Physical Activity Enjoyment and Motor Difficulties” <span class="tag accent">New</span></div>
     <div class="meta">with Martina Lušková · Replication comment for the Institute for Replication (I4R), November 2026</div>
-    <p class="abstract">We re-examine Meachon et al. (2025) using the authors' deposited data. Many results of the online-survey study reproduce, but several headline statements do not: once covariates are added, physical activity does not predict negative affect in any specification, and in the smaller diary and actigraphy study no measure of physical activity predicts positive affect.</p>
+    <details class="abs"><summary>Abstract</summary><p>We re-examine Meachon et al. (2025) using the authors' deposited data. Many results of the online-survey study reproduce, but several headline statements do not: once covariates are added, physical activity does not predict negative affect in any specification, and in the smaller diary and actigraphy study no measure of physical activity predicts positive affect.</p></details>
   </div>
 
   <div class="pub">
     <div class="title">A Comment on “Fitness and Executive Function as Mediators between Physical Activity and Academic Achievement” <span class="tag accent">New</span></div>
     <div class="meta">with Martina Lušková · Replication comment for the Institute for Replication (I4R), November 2026</div>
-    <p class="abstract">We reconstruct the serial mediation analysis of Visier-Alfonso et al. (2021) from the deposited data, since the replication package contains no code. The indirect effects behind the main conclusions reproduce, but on samples of 133–134 children rather than the 186 reported, below the article's own power-analysis requirement. Table 2 and several total effects do not reproduce, and some numbers in the text contradict the article's own tables.</p>
-    <div class="plinks"><a href="https://doi.org/10.17605/OSF.IO/V3BFJ">Code</a></div>
+    <details class="abs"><summary>Abstract</summary><p>We reconstruct the serial mediation analysis of Visier-Alfonso et al. (2021) from the deposited data, since the replication package contains no code. The indirect effects behind the main conclusions reproduce, but on samples of 133–134 children rather than the 186 reported, below the article's own power-analysis requirement. Table 2 and several total effects do not reproduce, and some numbers in the text contradict the article's own tables.</p></details>
+    <div class="plinks"><a href="https://doi.org/10.17605/OSF.IO/V3BFJ">Replication package</a></div>
   </div>
 
   <div class="pub">
     <div class="title">Generative AI Boosts Productivity across the Expertise Ladder <span class="tag">Submitted to PNAS</span></div>
     <div class="meta">Juan P. Aparicio, David Valenta, Derek Mikola, …, Abel Brodeur · about 300 co-authors, Institute for Replication, 2026</div>
-    <p class="abstract">A randomized experiment in which 276 researchers, from undergraduates to senior academics in economics, political science, psychology and management, spent seven hours reproducing published results, searching for errors, proposing robustness checks and writing referee reports. Access to generative AI improved performance on all four tasks, in both computational and written work, in sharp contrast to the institute's 2024 experiment, where AI-assisted teams did about as well as human-only teams.</p>
+    <details class="abs"><summary>Abstract</summary><p>A randomized experiment in which 276 researchers, from undergraduates to senior academics in economics, political science, psychology and management, spent seven hours reproducing published results, searching for errors, proposing robustness checks and writing referee reports. Access to generative AI improved performance on all four tasks, in both computational and written work, in sharp contrast to the institute's 2024 experiment, where AI-assisted teams did about as well as human-only teams.</p></details>
   </div>
 
   <div class="pub">
@@ -81,22 +98,22 @@
   <div class="pub">
     <div class="title">The Elasticity of Substitution between Native and Immigrant Labor: A Meta-Analysis <span class="tag accent">Conditionally accepted, Journal of Economic Surveys</span></div>
     <div class="meta">with Tomáš Havránek, Zuzana Iršová and Jiří Schwarz · CEPR Discussion Paper 21326 · IES Working Paper 8/2025 · arXiv:2609.26062</div>
-    <p class="abstract">We collect 1,091 estimates from 41 studies and find strong evidence of selective reporting: less precise estimates are systematically associated with lower elasticities. Correcting for this bias raises the implied elasticity from about 13 to about 22, implying roughly 40% less relative-wage pressure from immigration than uncorrected results suggest. Our best-practice estimate for regional models is about 17.</p>
-    <div class="plinks"><a href="https://cepr.org/publications/dp21326">CEPR</a> <a href="https://arxiv.org/abs/2609.26062">arXiv</a> <a href="https://meta-analysis.cz/migrant/">Data &amp; code</a></div>
+    <details class="abs"><summary>Abstract</summary><p>We collect 1,091 estimates from 41 studies and find strong evidence of selective reporting: less precise estimates are systematically associated with lower elasticities. Correcting for this bias raises the implied elasticity from about 13 to about 22, implying roughly 40% less relative-wage pressure from immigration than uncorrected results suggest. Our best-practice estimate for regional models is about 17.</p></details>
+    <div class="plinks"><a href="https://cepr.org/publications/dp21326">CEPR</a> <a href="https://arxiv.org/abs/2609.26062">arXiv</a> <a href="https://meta-analysis.cz/migrant/">Replication package</a></div>
   </div>
 
   <div class="pub">
     <div class="title">Do Pay Transparency Laws Reduce the Gender Wage Gap? Insights from a Meta-Analysis <span class="tag">Submitted to Labour Economics</span></div>
     <div class="meta">with Michaela Hasíková · earlier version: IES Working Paper 22/2025</div>
-    <p class="abstract">Pay transparency laws are a prominent policy response to the gender wage gap, but the evidence on their effectiveness is mixed. We collect 365 estimates from 19 studies that evaluate four policy designs in ten countries. The average reported estimate is a relative wage gain for women of about 1%, and estimators that correct for publication bias return 0.5% to 0.9%. Model averaging identifies the recipient of the information as the strongest correlate of the reported effects: policies that make pay information public are associated with a relative wage gain for women of 1.6%, while disclosure inside the firm shows no detectable gain. No country in the sample has both designs, so the pattern is consistent with an accountability channel but cannot be separated from country differences.</p>
+    <details class="abs"><summary>Abstract</summary><p>Pay transparency laws are a prominent policy response to the gender wage gap, but the evidence on their effectiveness is mixed. We collect 365 estimates from 19 studies that evaluate four policy designs in ten countries. The average reported estimate is a relative wage gain for women of about 1%, and estimators that correct for publication bias return 0.5% to 0.9%. Model averaging identifies the recipient of the information as the strongest correlate of the reported effects: policies that make pay information public are associated with a relative wage gain for women of 1.6%, while disclosure inside the firm shows no detectable gain. No country in the sample has both designs, so the pattern is consistent with an accountability channel but cannot be separated from country differences.</p></details>
     <div class="plinks"><a href="https://ies.fsv.cuni.cz/en/do-pay-transparency-laws-reduce-gender-wage-gap-insights-meta-analysis">IES WP (2025 version)</a> <a href="https://ideas.repec.org/p/fau/wpaper/wp2025_22.html">RePEc</a></div>
   </div>
 
   <div class="pub">
     <div class="title">Effect of Exercise on Cognition, Memory, and Executive Function: A Study-Level Meta-Meta-Analysis Across Populations and Exercise Categories <span class="tag accent">Conditionally accepted, Sports Medicine</span></div>
     <div class="meta">with František Bartoš, Martina Lušková, Kseniya Bortnikova, Karolína Hozová, Zuzana Iršová and Tomáš Havránek · IES Working Paper 31/2025 · PsyArXiv</div>
-    <p class="abstract">We synthesize 2,239 effect sizes from 215 meta-analyses of randomized controlled trials. After correcting for publication bias, exercise shows a modest benefit for general cognition but negligible effects on memory and executive function, suggesting that broad claims of generalized cognitive enhancement are premature.</p>
-    <div class="plinks"><a href="https://osf.io/preprints/psyarxiv/qr8e2_v1">Preprint</a> <a href="https://meta-analysis.cz/exercise/">Data &amp; code</a></div>
+    <details class="abs"><summary>Abstract</summary><p>We synthesize 2,239 effect sizes from 215 meta-analyses of randomized controlled trials. After correcting for publication bias, exercise shows a modest benefit for general cognition but negligible effects on memory and executive function, suggesting that broad claims of generalized cognitive enhancement are premature.</p></details>
+    <div class="plinks"><a href="https://osf.io/preprints/psyarxiv/qr8e2_v1">Preprint</a> <a href="https://meta-analysis.cz/exercise/">Replication package</a></div>
   </div>
 
   <div class="pub">
@@ -105,7 +122,7 @@
     <div class="plinks"><a href="https://ideas.repec.org/f/pka1516.html">RePEc</a></div>
   </div>
 
-  <h2>Work in progress</h2>
+  <h2 id="in-progress">Work in progress</h2>
   <div class="pub">
     <div class="title">Understanding Long-Term Labor Supply Responses: A Meta-Analysis of Hicksian Elasticity</div>
     <div class="meta">Funded by the Charles University Grant Agency (GAUK 378225), principal investigator</div>
@@ -128,7 +145,15 @@
     <div class="title">The Role of Visual Cues in Hiring Decisions: Evidence from a Field Experiment</div>
   </div>
 
-  <h2>Grants and awards</h2>
+  <h2 id="replication">Replication packages</h2>
+  <p>Data and code for my papers are public wherever possible.</p>
+  <ul class="clean">
+    <li><span>The Elasticity of Substitution between Native and Immigrant Labor: data, code and the paper</span><span class="when"><a href="https://meta-analysis.cz/migrant/">meta-analysis.cz/migrant</a></span></li>
+    <li><span>Effect of Exercise on Cognition, Memory, and Executive Function: data and code</span><span class="when"><a href="https://meta-analysis.cz/exercise/">meta-analysis.cz/exercise</a></span></li>
+    <li><span>A Comment on “Fitness and Executive Function as Mediators…”: R code</span><span class="when"><a href="https://doi.org/10.17605/OSF.IO/V3BFJ">osf.io/v3bfj</a></span></li>
+  </ul>
+
+  <h2 id="grants">Grants and awards</h2>
   <ul class="timeline">
     <li><span class="when">2027</span><span><strong>MSCA Staff Exchanges: M4G</strong>, team member; research secondment to METRICS, Stanford University (Jan – Mar 2027)</span></li>
     <li><span class="when">2025 –</span><span><strong>Charles University Grant Agency (GAUK 378225)</strong>, principal investigator: Understanding Long-Term Labor Supply Responses</span></li>
@@ -140,7 +165,7 @@
     <li><span class="when">2021</span><span><strong>Honorable Mention, Young Economist of the Year</strong>, awarded by the President of the Czech Economic Society</span></li>
   </ul>
 
-  <h2>Presentations and visits</h2>
+  <h2 id="talks">Conferences and visits</h2>
   <ul class="clean">
     <li><span>Research visit, METRICS, Stanford University (upcoming)</span><span class="when">Jan – Mar 2027</span></li>
     <li><span>Czech Economic Society Conference</span><span class="when">Nov 2026</span></li>
@@ -159,7 +184,7 @@
     <li><span>LEER Conference on Education Economics, Leuven</span><span class="when">Mar 2022</span></li>
   </ul>
 
-  <h2>Refereeing and media</h2>
+  <h2 id="service">Refereeing and media</h2>
   <ul class="clean">
     <li><span>Referee for the <em>Journal of Economic Surveys</em></span><span class="when">2026</span></li>
     <li><span>Quoted in <em>Týdeník Ekonom</em> on the wage effects of labour migration</span><span class="when">Oct 2026</span></li>
