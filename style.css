@@ -123,7 +123,8 @@ ul.clean .when{white-space:nowrap}
 .timeline li:last-child{border-bottom:none}
 table{width:100%;border-collapse:collapse;font-size:.95rem}
 th,td{text-align:left;padding:.6rem .5rem .6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
-td:nth-child(2){white-space:nowrap;font:400 .78rem/2 var(--mono);color:var(--muted)}
+td:nth-child(2){white-space:nowrap}
+table.dated td:nth-child(2){font:400 .78rem/2 var(--mono);color:var(--muted)}
 th{font:500 .7rem var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em;border-bottom:1px solid var(--text)}
 td strong{color:var(--accent)}
 
